@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1b1712">
+<meta name="description" content="Planejador demonstrativo de festa com pizza da Bonna Pizzaria, no Demarchi, São Bernardo do Campo. Calcule uma estimativa de pizzas e peça orçamento de evento pelo WhatsApp.">
+<meta property="og:title" content="Bonna Festa | Planeje sua festa com pizza">
+<meta property="og:description" content="Informe os convidados e o formato da festa. Receba uma estimativa inicial e consulte a Bonna pelo WhatsApp.">
+<meta property="og:type" content="website">
+<title>Bonna Festa | Planeje sua festa com pizza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1712;--bg2:#262019;--panel:#30271e;--ink:#f8f1e7;--muted:#c3b6a4;--gold:#d9b77b;--orange:#c96b43;--cream:#f1e5d4;--line:#584735;--green:#67775a;--white:#fffaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}.top{background:#0f0d0a;color:var(--gold);padding:10px 14px;text-align:center;font-size:10px;letter-spacing:.2em;text-transform:uppercase}.header{position:sticky;top:0;z-index:20;background:#1b1712ed;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}.nav{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:43px;height:43px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:italic 600 21px 'Playfair Display'}.brand strong{display:block;font:600 18px 'Playfair Display';letter-spacing:.12em}.brand small{display:block;color:var(--orange);font-size:9px;letter-spacing:.24em;margin-top:3px}.navlinks{display:flex;gap:24px}.navlinks a{font-size:10px;text-decoration:none;color:#d4c4b0;letter-spacing:.14em;text-transform:uppercase}.navlinks a:hover{color:var(--gold)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 18px;text-decoration:none;text-transform:uppercase;letter-spacing:.13em;font-size:10px;font-weight:700;border:1px solid var(--gold);transition:.2s}.navcta{color:var(--gold)}.btn.primary{background:var(--gold);color:#22170f}.btn.ghost{color:var(--ink);border-color:#8c7a63}.btn:hover,.navcta:hover{background:var(--orange);border-color:var(--orange);color:#fff;transform:translateY(-2px)}.hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:#1f1913}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1b1712f5 0%,#1b1712e6 42%,#1b171270 100%),url('https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1900&q=88') center/cover}.hero:after{content:"";position:absolute;inset:18px;border:1px solid #d9b77b5e;pointer-events:none}.hero-copy{position:relative;z-index:1;max-width:730px;padding:100px 0}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:700}.eyebrow:before{content:"";width:34px;height:1px;background:var(--orange)}h1,h2,h3{font-family:'Playfair Display',serif}h1{font-size:clamp(49px,7.5vw,89px);font-weight:500;line-height:.98;letter-spacing:-.05em;margin:22px 0}h1 em{color:var(--gold);font-weight:500}.hero p{max-width:535px;color:#ded1c1;font-size:16px;line-height:1.9}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:54px;color:#d0c0ab;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.hero-meta b{color:var(--gold)}.intro{padding:90px 0 65px;text-align:center}.intro .eyebrow{justify-content:center;color:var(--orange)}.intro h2{font-size:clamp(37px,5vw,58px);line-height:1.08;max-width:790px;margin:18px auto;font-weight:500}.intro p{max-width:670px;margin:auto;color:var(--muted);font-size:14px;line-height:1.9}.feature{padding:20px 0 90px}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature-card{background:var(--panel);border:1px solid #ffffff13;padding:26px}.feature-card span{font:italic 29px 'Playfair Display';color:var(--gold)}.feature-card h3{font-size:22px;font-weight:500;margin:12px 0 8px}.feature-card p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}.planner{background:var(--cream);color:#241b14;padding:90px 0}.planner-head{max-width:700px;margin-bottom:35px}.planner-head .eyebrow{color:#965b3d}.planner-head h2{font-size:clamp(38px,5.3vw,62px);line-height:1.02;font-weight:500;margin:16px 0}.planner-head p{color:#6c5b4b;font-size:14px;line-height:1.9}.planner-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}.form-card,.result-card{background:#fffaf3;border:1px solid #e2d5c4;padding:27px}.form-card h3,.result-card h3{font-size:25px;font-weight:500;margin:0 0 23px}.field{margin-bottom:18px}.field label{display:block;font-weight:700;font-size:11px;margin-bottom:8px;color:#30271f}.field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1px solid #cfc1af;background:white;color:#282017;border-radius:2px;font:13px 'DM Sans',sans-serif;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#9f653f;box-shadow:0 0 0 3px #c96b4320}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.radios{display:grid;grid-template-columns:1fr 1fr;gap:9px}.radio{position:relative}.radio input{position:absolute;opacity:0}.radio label{display:block;border:1px solid #d1c2b0;padding:13px;min-height:61px;cursor:pointer;font-size:11px;font-weight:600;line-height:1.45}.radio input:checked+label{border-color:#a65d3d;background:#f5e8dc;box-shadow:inset 0 0 0 1px #a65d3d}.radio input:focus-visible+label{outline:2px solid #965b3d;outline-offset:2px}.hint{color:#7e7061;font-size:10px;line-height:1.6;margin-top:7px}.result-card{background:#241d16;color:var(--ink);border-color:#241d16;position:sticky;top:105px}.result-card h3{color:var(--gold)}.result-card p{font-size:12px;color:#c8b9a6;line-height:1.8}.big-result{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-top:1px solid #5b4935;border-bottom:1px solid #5b4935}.big-result strong{font:600 54px 'Playfair Display';color:var(--gold)}.big-result span{font-size:12px;color:#e1d1bc}.summary{margin:17px 0;padding:15px;background:#17130f;border:1px solid #584735;color:#e9dfd0;font-size:12px;line-height:1.85;white-space:pre-line;min-height:122px}.result-card .btn{width:100%;margin-top:10px}.fine{font-size:10px!important;color:#9b8b78!important;margin-top:13px}.menu-info{padding:90px 0}.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.menu-card{background:var(--panel);overflow:hidden;border:1px solid #ffffff12}.menu-card img{width:100%;height:300px;object-fit:cover}.menu-content{padding:24px}.menu-content small{color:var(--gold);font-size:9px;letter-spacing:.18em;text-transform:uppercase}.menu-content h3{font-size:26px;margin:9px 0;font-weight:500}.menu-content p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}.events{background:#694936;padding:78px 0;color:#fff4e7}.events-grid{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.events h2{font-size:clamp(38px,5vw,60px);line-height:1.02;font-weight:500;margin:14px 0}.events p{color:#f2decb;max-width:680px;font-size:14px;line-height:1.85}.events .btn{border-color:#f5dfc9;color:white}.events .btn:hover{background:#211811;border-color:#211811}.contact{padding:88px 0;background:#0e0c0a}.contact-grid{display:grid;grid-template-columns:1fr .9fr;gap:55px}.contact h2{font-size:clamp(37px,5vw,59px);line-height:1.04;font-weight:500;margin:15px 0}.contact p{font-size:14px;color:var(--muted);line-height:1.85}.details{border-top:1px solid var(--line)}.detail{display:grid;grid-template-columns:105px 1fr;gap:15px;padding:17px 0;border-bottom:1px solid var(--line)}.detail small{font-size:9px;color:var(--gold);letter-spacing:.16em;text-transform:uppercase}.detail span{font-size:13px;color:#e7d8c7;line-height:1.7}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.footer{background:#070605;color:#867a68;padding:25px 0;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.mobile-cta{display:none}
+@media(max-width:800px){.wrap{width:min(100% - 34px,640px)}.nav{min-height:72px}.navlinks{display:none}.navcta{font-size:9px;padding:12px}.hero{min-height:660px}.hero-copy{padding:88px 0}.hero-meta{gap:14px;margin-top:38px}.intro{padding:68px 0 45px}.feature{padding:15px 0 67px}.feature-grid{grid-template-columns:1fr}.planner{padding:68px 0}.planner-grid{grid-template-columns:1fr}.result-card{position:static}.form-card,.result-card{padding:22px}.two{grid-template-columns:1fr 1fr}.menu-grid{grid-template-columns:1fr}.menu-card img{height:250px}.events{padding:65px 0}.events-grid{grid-template-columns:1fr;gap:15px}.contact{padding:68px 0}.contact-grid{grid-template-columns:1fr;gap:25px}.mobile-cta{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:30;box-shadow:0 7px 24px #0008}.mobile-cta .btn{width:100%;padding:17px}.footer{padding-bottom:90px}}
+@media(max-width:430px){.two{grid-template-columns:1fr}.radios{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top">Desde 1999 · Pizzas artesanais · Demarchi · São Bernardo do Campo</div>
+<header class="header"><div class="wrap nav">
+ <a class="brand" href="#inicio" aria-label="Bonna Pizzaria — início"><span class="mark">B</span><span><strong>BONNA PIZZARIA</strong><small>ARTESANAL DESDE 1999</small></span></a>
+ <nav class="navlinks" aria-label="Navegação principal"><a href="#diferenciais">Nossa diferença</a><a href="#planejador">Festa com pizza</a><a href="#sabores">Sabores</a><a href="#contato">Contato</a></nav>
+ <a class="navcta" href="https://wa.me/5511959841445?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20Bonna%20Pizzaria." target="_blank" rel="noopener">Falar com a Bonna ↗</a>
+</div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap"><div class="hero-copy">
+ <div class="eyebrow">Demarchi · São Bernardo do Campo</div>
+ <h1>Uma boa festa<br>começa com <em>pizza de verdade.</em></h1>
+ <p>Desde 1999, a Bonna prepara pizzas artesanais com massa fina, molho caseiro e ingredientes escolhidos. Agora você pode começar a planejar sua festa com pizza em poucos passos.</p>
+ <div class="hero-actions"><a class="btn primary" href="#planejador">Planejar minha festa ↘</a><a class="btn ghost" href="https://www.bonnapizzaria.com.br/menu" target="_blank" rel="noopener">Conhecer o cardápio ↗</a></div>
+ <div class="hero-meta"><span><b>1999</b> · Tradição</span><span><b>35 cm</b> · Pizza grande</span><span><b>À vista</b> · Preparo transparente</span></div>
+</div></div></section>
+<section class="intro" id="diferenciais"><div class="wrap">
+ <div class="eyebrow">A diferença Bonna</div>
+ <h2>Você vê onde sua pizza é preparada. E sabe o cuidado que existe em cada etapa.</h2>
+ <p>A Bonna destaca o preparo das pizzas no salão, em bancada isolada por vidro, deixando ingredientes e equipamentos à vista. Uma história de bairro construída desde 1999.</p>
+</div></section>
+<section class="feature"><div class="wrap feature-grid">
+ <article class="feature-card"><span>01</span><h3>Preparo transparente</h3><p>A montagem acontece no salão, com a preparação visível aos clientes.</p></article>
+ <article class="feature-card"><span>02</span><h3>Massa fina e artesanal</h3><p>O cardápio apresenta pizzas em massa fina com molho especial caseiro.</p></article>
+ <article class="feature-card"><span>03</span><h3>Festa com pizza</h3><p>Opções de massas, discos pré-assados, ingredientes e instruções para eventos.</p></article>
+</div></section>
+<section class="planner" id="planejador"><div class="wrap">
+ <div class="planner-head"><div class="eyebrow">Planejador de festa Bonna</div><h2>Quantas pizzas sua festa precisa?</h2><p>Informe o número de convidados, escolha o tamanho e veja uma estimativa inicial para conversar com a equipe. Você também pode consultar a opção de receber pizzas prontas ou preparar no forno do seu espaço com discos, massas e ingredientes.</p></div>
+ <div class="planner-grid">
+  <form class="form-card" id="partyForm">
+   <h3>Conte pra gente sobre sua festa</h3>
+   <div class="two">
+    <div class="field"><label for="adults">Adultos</label><input id="adults" type="number" min="0" max="500" value="20" inputmode="numeric"></div>
+    <div class="field"><label for="children">Crianças</label><input id="children" type="number" min="0" max="500" value="5" inputmode="numeric"></div>
+   </div>
+   <div class="field"><label for="size">Tamanho da pizza</label><select id="size"><option value="8" selected>Grande — 35 cm — 8 pedaços</option><option value="6">Média — 30 cm — 6 pedaços</option><option value="4">Brotinho — 25 cm — 4 pedaços</option></select><div class="hint">Tamanhos e porções conforme o cardápio online da Bonna.</div></div>
+   <div class="field"><label for="appetite">Como será o consumo?</label><select id="appetite"><option value="2">Leve — cerca de 2 pedaços por adulto</option><option value="3" selected>Padrão — cerca de 3 pedaços por adulto</option><option value="4">Reforçado — cerca de 4 pedaços por adulto</option></select></div>
+   <div class="field"><label>Como prefere organizar?</label><div class="radios">
+    <div class="radio"><input type="radio" name="format" id="ready" value="Quero consultar pizzas prontas, com pedido agendado" checked><label for="ready">🍕 Pizzas prontas, agendadas</label></div>
+    <div class="radio"><input type="radio" name="format" id="oven" value="Tenho forno no local e quero consultar massas, discos pré-assados, ingredientes e instruções"><label for="oven">🔥 Tenho forno e quero preparar</label></div>
+   </div></div>
+   <div class="two">
+    <div class="field"><label for="date">Data do evento</label><input id="date" type="date"></div>
+    <div class="field"><label for="district">Bairro do evento</label><input id="district" placeholder="Ex.: Demarchi"></div>
+   </div>
+   <div class="field"><label for="event">Tipo de comemoração</label><select id="event"><option>Aniversário</option><option>Confraternização</option><option>Festa em casa ou condomínio</option><option>Evento empresarial</option><option>Outro encontro</option></select></div>
+   <div class="field"><label for="notes">Algum detalhe ou sabor preferido? (opcional)</label><textarea id="notes" rows="3" placeholder="Ex.: metade muçarela e metade calabresa, crianças, horário..."></textarea></div>
+   <button class="btn primary" type="button" id="calc" style="width:100%;cursor:pointer">Calcular estimativa ↻</button>
+  </form>
+  <aside class="result-card">
+   <div class="eyebrow">Sua estimativa inicial</div>
+   <h3>Uma primeira ideia para planejar.</h3>
+   <p>O cálculo usa a quantidade de convidados, o consumo selecionado e o número de pedaços por tamanho. A equipe da Bonna confirma a quantidade ideal e o orçamento do evento.</p>
+   <div class="big-result"><strong id="pizzaCount">12</strong><span id="pizzaUnit">pizzas grandes estimadas</span></div>
+   <div class="summary" id="summary" aria-live="polite">20 adultos e 5 crianças
+Consumo padrão, com margem de planejamento.
+Estimativa: 12 pizzas grandes de 35 cm.</div>
+   <a class="btn primary" id="send" href="https://wa.me/5511959841445" target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp ↗</a>
+   <a class="btn ghost" href="https://www.bonnapizzaria.com.br/menu" target="_blank" rel="noopener">Ver cardápio completo ↗</a>
+   <p class="fine">Estimativa demonstrativa, não cálculo oficial da Bonna nem pedido confirmado. A regra considera 3 pedaços por adulto e 2 por criança no padrão, com reserva de 10%. O resultado pode variar conforme duração, acompanhamentos, perfil dos convidados e formato da festa. Não inclui preço, entrega ou disponibilidade.</p>
+  </aside>
+ </div>
+</div></section>
+<section class="section menu-info" id="sabores"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">No cardápio Bonna</div><h2>Clássicos, especiais e combinações do seu jeito.</h2><p>Alguns sabores destacados no cardápio público. As combinações podem ser modificadas conforme a necessidade do cliente; consulte a equipe para confirmar disponibilidade e valores atuais.</p></div>
+ <div class="menu-grid">
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85" alt="Pizza de muçarela com tomate, fotografia ilustrativa" loading="lazy"><div class="menu-content"><small>Clássico da casa</small><h3>Muçarela & Margherita</h3><p>Muçarela, tomate e molho caseiro; na Margherita, manjericão fresco e toque de parmesão.</p></div></article>
+  <article class="menu-card"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1000&q=85" alt="Pizza de calabresa com cebola, fotografia ilustrativa" loading="lazy"><div class="menu-content"><small>Para compartilhar</small><h3>Calabresa & Portuguesa</h3><p>Opções tradicionais do cardápio, com combinações que agradam diferentes convidados.</p></div></article>
+ </div>
+ <p class="fine">Fotos ilustrativas de pizzas, não imagens confirmadas dos produtos da Bonna. Consulte o cardápio oficial para ingredientes, tamanhos e preços atuais.</p>
+ <div style="margin-top:20px"><a class="btn primary" href="https://www.bonnapizzaria.com.br/menu" target="_blank" rel="noopener">Abrir cardápio oficial ↗</a></div>
+</div></section>
+<section class="events"><div class="wrap events-grid">
+ <div><div class="eyebrow">Eventos com pizza</div><h2>Você tem o forno? A Bonna ajuda com o resto.</h2><p>A pizzaria divulga fornecimento de massas, discos pré-assados, alguns ingredientes diferenciados e instruções de preparo para festas em casa ou condomínio. Para quem prefere menos trabalho, também informa condições diferenciadas para pedidos agendados com antecedência.</p></div>
+ <a class="btn" href="https://wa.me/5511959841445?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20as%20op%C3%A7%C3%B5es%20de%20eventos%20com%20pizza%20da%20Bonna." target="_blank" rel="noopener">Consultar evento ↗</a>
+</div></section>
+<section class="section contact" id="contato"><div class="wrap contact-grid">
+ <div><div class="eyebrow">Bonna Pizzaria · Demarchi</div><h2>Da família para a mesa. Desde 1999.</h2><p>Venha conhecer a casa ou consulte pelo WhatsApp os pedidos agendados, eventos e opções para sua comemoração.</p><div class="contact-actions"><a class="btn primary" href="https://wa.me/5511959841445?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20Bonna%20Pizzaria." target="_blank" rel="noopener">WhatsApp ↗</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Rua+Mateos+Demarchi%2C+58%2C+Demarchi%2C+S%C3%A3o+Bernardo+do+Campo%2C+SP" target="_blank" rel="noopener">Como chegar ↗</a></div></div>
+ <div class="details">
+  <div class="detail"><small>Endereço</small><span>Rua Mateos Demarchi, 58<br>Demarchi · São Bernardo do Campo/SP · 09820-270</span></div>
+  <div class="detail"><small>WhatsApp</small><span><a href="https://wa.me/5511959841445" target="_blank" rel="noopener">(11) 95984-1445</a></span></div>
+  <div class="detail"><small>Horário</small><span>Segunda a sábado · 18h às 23h30<br>Domingo · 18h às 23h</span></div>
+  <div class="detail"><small>Site oficial</small><span><a href="https://www.bonnapizzaria.com.br/" target="_blank" rel="noopener">bonnapizzaria.com.br ↗</a></span></div>
+  <p class="fine">Esta é uma demonstração independente de uma ferramenta complementar. Não é um canal oficial da Bonna, não recebe nem registra pedidos e não substitui a confirmação de orçamento pela equipe. A quantidade é uma estimativa de planejamento.</p>
+ </div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap"><span>Proposta de ferramenta complementar · Theodor Steiner</span><span>Bonna Pizzaria · Demarchi · 2026</span></div></footer>
+<div class="mobile-cta"><a class="btn primary" href="#planejador">Planejar minha festa ↗</a></div>
+<script>
+(function(){
+ const $=id=>document.getElementById(id);
+ const num=(id)=>Math.max(0,Math.min(500,Number($(id).value)||0));
+ const fmt=n=>new Intl.NumberFormat('pt-BR').format(n);
+ function update(){
+  const adults=num('adults'), children=num('children');
+  const slicesAdult=Number($('appetite').value)||3;
+  const slicesChild=Math.max(1,Math.round(slicesAdult*0.67));
+  const perPizza=Number($('size').value)||8;
+  const sizeLabel=$('size').selectedOptions[0].text;
+  const event=$('event').value;
+  const format=document.querySelector('input[name="format"]:checked')?.value||'Consultar formato com a Bonna';
+  const date=$('date').value||'A combinar';
+  const district=$('district').value.trim()||'A informar';
+  const notes=$('notes').value.trim()||'Nenhum detalhe adicional';
+  const demand=Math.ceil((adults*slicesAdult+children*slicesChild)*1.10);
+  const pizzas=Math.ceil(demand/perPizza);
+  const unit=perPizza===8?'pizzas grandes estimadas':perPizza===6?'pizzas médias estimadas':'brotinhos estimados';
+  $('pizzaCount').textContent=fmt(pizzas);
+  $('pizzaUnit').textContent=unit;
+  const summary=[
+   adults+' adultos e '+children+' crianças.',
+   'Ocasião: '+event+'.',
+   'Formato: '+format+'.',
+   'Tamanho escolhido: '+sizeLabel+'.',
+   'Estimativa calculada: '+pizzas+' unidades ('+demand+' pedaços considerados).',
+   'Data: '+date+'. Bairro: '+district+'.',
+   'Observações: '+notes+'.'
+  ].join('\n');
+  $('summary').textContent=summary;
+  const message=[
+   'Olá, Bonna! Gostaria de consultar um orçamento para uma festa com pizza.',
+   '',
+   'Convidados: '+adults+' adultos e '+children+' crianças.',
+   'Ocasião: '+event,
+   'Formato desejado: '+format,
+   'Tamanho de referência: '+sizeLabel,
+   'Estimativa de planejamento: '+pizzas+' unidades ('+demand+' pedaços considerados; a confirmar com a equipe).',
+   'Data: '+date,
+   'Bairro: '+district,
+   'Observações: '+notes,
+   '',
+   'Podem me orientar sobre quantidade, opções e orçamento?'
+  ].join('\n');
+  $('send').href='https://wa.me/5511959841445?text='+encodeURIComponent(message);
+ }
+ $('calc').addEventListener('click',update);
+ $('partyForm').addEventListener('input',update);
+ $('partyForm').addEventListener('change',update);
+ update();
+})();
+</script>
+</body>
+</html>
