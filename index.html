@@ -1,185 +1,61 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<title>Institutional Auto Trader — FULL AUTO</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Theodor Steiner | Tecnologia, Inteligência Artificial, Música e Negócios</title>
+<meta name="description" content="Site oficial de Theodor Steiner. Conheça seus projetos de inteligência artificial, STEINER-PONTE, criação musical, iniciativas empresariais e pesquisa histórica.">
+<meta name="author" content="Theodor Steiner">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Theodor Steiner">
+<meta property="og:title" content="Theodor Steiner | Criador independente">
+<meta property="og:description" content="Tecnologia, inteligência artificial, música e iniciativas empresariais.">
+<meta property="og:locale" content="pt_BR">\n<meta property="og:url" content="https://theodor28.github.io/institutional-auto-trader/">\n<link rel="canonical" href="https://theodor28.github.io/institutional-auto-trader/">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="pt-BR" href="./">
+<link rel="alternate" hreflang="en" href="./#english">
+<link rel="alternate" hreflang="x-default" href="./">
 <style>
-body{background:#0b0f14;color:#cfd8dc;font-family:monospace;padding:16px}
-input,button{background:#111;color:#0f0;border:1px solid #333;padding:6px;margin:4px}
-button{cursor:pointer}
-.slider{width:220px}
-#price{color:#0f0;font-size:18px;margin:6px 0}
-#chat{background:#05080d;border:1px solid #222;padding:8px;height:180px;overflow-y:auto}
-#boleta{position:absolute;right:20px;top:80px;width:300px;background:#05080d;border:2px solid #900;padding:12px}
-#boleta h3{margin:0 0 8px;color:#f00;text-align:center}
-.bo-item{margin:6px 0}
-table{width:100%;border-collapse:collapse;margin-top:10px}
-th,td{border:1px solid #222;padding:5px;text-align:center;font-size:12px}
-th{background:#111}
-.badge{display:inline-block;border:1px solid #222;padding:4px 8px;margin-right:6px;font-size:11px}
+:root{--navy:#101827;--navy2:#1a2940;--gold:#d6b56d;--paper:#f5f3ee;--ink:#172033;--muted:#647084}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:var(--navy);color:white;min-height:650px;position:relative;overflow:hidden}header:after{content:"";position:absolute;width:580px;height:580px;border:1px solid #d6b56d44;border-radius:50%;right:-130px;top:80px;box-shadow:0 0 0 50px #d6b56d0c,0 0 0 100px #d6b56d08}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;position:relative;z-index:1}.brand{font-size:14px;font-weight:800;letter-spacing:.2em}.brand span{color:var(--gold)}.navlinks{display:flex;gap:24px;font-size:13px}.navlinks a{text-decoration:none;color:#d5dce7}.lang{background:transparent;color:white;border:1px solid #ffffff55;border-radius:30px;padding:7px 13px;cursor:pointer}
+.hero{position:relative;z-index:1;padding:105px 0 115px;max-width:800px}.eyebrow,.kicker{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}h1{font-size:clamp(48px,8vw,94px);line-height:.98;letter-spacing:-.065em;margin:24px 0}.hero p{font-size:clamp(18px,2.3vw,22px);color:#cbd3df;max-width:690px}.tag{display:inline-block;margin-top:20px;padding-left:14px;border-left:2px solid var(--gold);color:#e7d6ad;font-size:14px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-block;padding:13px 19px;border-radius:3px;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.04em}.primary{background:var(--gold);color:#111827}.secondary{border:1px solid #ffffff55;color:white}
+section{padding:82px 0}h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.04em;margin:12px 0 18px}.intro{color:var(--muted);max-width:760px;font-size:17px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px}.card{background:white;border:1px solid #e6e2d9;padding:27px;min-height:205px}.num{font-size:11px;color:#9a7838;font-weight:800;letter-spacing:.15em}.card h3{font-size:22px;margin:14px 0 8px}.card p{color:var(--muted);margin:0}.manifesto{background:var(--navy2);color:white}.manifesto blockquote{font-size:clamp(26px,4vw,42px);line-height:1.2;letter-spacing:-.035em;margin:0;max-width:900px}.manifesto p{color:#bdc7d5;max-width:700px}.bio{display:grid;grid-template-columns:1fr 1fr;gap:48px}.facts{border-top:1px solid #d8d2c7}.fact{padding:16px 0;border-bottom:1px solid #d8d2c7;display:flex;justify-content:space-between;gap:16px}.fact span{color:var(--muted);text-align:right}.social{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px}.social a{font-weight:700;color:#7d612e}.contact{background:#eae6dc}.contactbox{display:flex;justify-content:space-between;align-items:center;gap:30px}footer{background:var(--navy);color:#aeb8c8;padding:26px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:720px){.navlinks{display:none}.hero{padding:82px 0}.grid,.bio{grid-template-columns:1fr}section{padding:62px 0}.contactbox{display:block}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Theodor Steiner","url":"https://theodor28.github.io/institutional-auto-trader/","description":"Criador independente com projetos e interesses nas áreas de inteligência artificial, automação local, criação musical, negócios e pesquisa histórica.","knowsAbout":["Inteligência artificial","Automação local","Desenvolvimento de software","Criação musical","Empreendedorismo","Pesquisa histórica"],"sameAs":["https://github.com/theodor28","https://www.tiktok.com/@theodorsteiner2"]}
+</script>
 </head>
 <body>
-
-<h2>INSTITUTIONAL AUTO TRADER — FULL AUTO</h2>
-
-<input id="apiKey" type="password" placeholder="GPT API KEY" style="width:420px"><br>
-
-<label>Agressividade</label><br>
-<input id="agro" type="range" min="1" max="5" value="3" class="slider">
-<span id="agroLabel">NORMAL</span><br>
-
-<button onclick="start()">START</button>
-<button onclick="pause()">PAUSE</button>
-
-<div id="price">Preço BTCUSDT: --</div>
-
-<div>
-<span class="badge">MODO: <span id="mood">CALMO</span></span>
-</div>
-
-<div id="chat"></div>
-
-<div id="boleta">
-<h3>BOLETA</h3>
-<div class="bo-item">Status: <span id="bStatus">AGUARDANDO</span></div>
-<div class="bo-item">Direção: <span id="bSide">--</span></div>
-<div class="bo-item">Entrada: <span id="bEntry">--</span></div>
-<div class="bo-item">Stop: <span id="bSL">--</span></div>
-<div class="bo-item">Alvo: <span id="bTP">--</span></div>
-<div class="bo-item">Preço Atual: <span id="bPrice">--</span></div>
-<div class="bo-item">PnL Parcial: <span id="bPnL">0.00</span></div>
-<div class="bo-item">Resultado: <span id="bResult">--</span></div>
-</div>
-
-<table>
-<thead>
-<tr>
-<th>Hora</th><th>Ação</th><th>Entrada</th><th>Stop</th><th>Alvo</th><th>PnL</th>
-</tr>
-</thead>
-<tbody id="log"></tbody>
-</table>
-
-<script>
-const WS="wss://stream.binance.com:9443/ws/btcusdt@kline_1m";
-const MODEL="gpt-4o-mini";
-let ws,price=0,closes=[],trade=null,paused=false;
-let capital=10000;
-
-const chat=document.getElementById("chat");
-const logBody=document.getElementById("log");
-
-const boStatus=bStatus=document.getElementById("bStatus");
-const boSide=document.getElementById("bSide");
-const boEntry=document.getElementById("bEntry");
-const boSL=document.getElementById("bSL");
-const boTP=document.getElementById("bTP");
-const boPrice=document.getElementById("bPrice");
-const boPnL=document.getElementById("bPnL");
-const boResult=document.getElementById("bResult");
-
-const agro=document.getElementById("agro");
-const agroLabel=document.getElementById("agroLabel");
-
-agro.oninput=()=>{
-  agroLabel.innerText=["CONSERVADOR","SELETIVO","NORMAL","AGRESSIVO","INSANO"][agro.value-1];
-  document.getElementById("mood").innerText=agro.value>=4?"PREDADOR":"CALMO";
-};
-
-const now=()=>new Date().toLocaleTimeString();
-const say=m=>{chat.innerHTML+=`<div>[${now()}] ${m}</div>`;chat.scrollTop=9999};
-const log=(a,e,s,t,p)=>{
-  const r=logBody.insertRow(0);
-  r.innerHTML=`<td>${now()}</td><td>${a}</td><td>${e||"-"}</td><td>${s||"-"}</td><td>${t||"-"}</td><td>${p||"-"}</td>`;
-};
-
-function connect(){
-  ws=new WebSocket(WS);
-  ws.onmessage=e=>{
-    const d=JSON.parse(e.data);
-    if(!d.k) return;
-    price=parseFloat(d.k.c);
-    document.getElementById("price").innerText="Preço BTCUSDT: "+price.toFixed(2);
-    boPrice.innerText=price.toFixed(2);
-    if(d.k.x){
-      closes.push(price);
-      if(closes.length>30) closes.shift();
-    }
-    manageTrade();
-  };
-}
-
-function calcTrade(side){
-  const risk=10+agro.value*5;
-  return{
-    side,
-    entry:price,
-    sl:side==="BUY"?price-risk:price+risk,
-    tp:side==="BUY"?price+risk:price-risk
-  };
-}
-
-function autoEntry(){
-  if(trade||closes.length<10) return;
-  if(Math.random()<(agro.value/6)){
-    const side=Math.random()>0.5?"BUY":"SELL";
-    trade=calcTrade(side);
-    boStatus.innerText="ABERTA";
-    boSide.innerText=side;
-    boEntry.innerText=trade.entry.toFixed(2);
-    boSL.innerText=trade.sl.toFixed(2);
-    boTP.innerText=trade.tp.toFixed(2);
-    say(`Entrei ${side}. Agora é gerenciamento.`);
-    log("OPEN",trade.entry,trade.sl,trade.tp);
-  }
-}
-
-function manageTrade(){
-  if(!trade) return;
-  let pnl=(price-trade.entry)*(trade.side==="BUY"?1:-1);
-  boPnL.innerText=pnl.toFixed(2);
-  if((trade.side==="BUY" && (price>=trade.tp||price<=trade.sl))||
-     (trade.side==="SELL"&&(price<=trade.tp||price>=trade.sl))){
-    boStatus.innerText="FECHADO";
-    boResult.innerText=pnl>0?"GAIN":"LOSS";
-    say(pnl>0?"Pegou alvo. Leitura correta.":"Stopou. Mercado mudou.");
-    log(pnl>0?"WIN":"LOSS",trade.entry,trade.sl,trade.tp,pnl.toFixed(2));
-    trade=null;
-  }
-}
-
-async function narrate(){
-  if(paused) return;
-  const r=await fetch("https://api.openai.com/v1/chat/completions",{
-    method:"POST",
-    headers:{
-      "Content-Type":"application/json",
-      "Authorization":"Bearer "+document.getElementById("apiKey").value
-    },
-    body:JSON.stringify({
-      model:MODEL,
-      max_tokens:70,
-      temperature:0.7,
-      messages:[
-        {role:"system",content:"Você é um trader institucional narrando o mercado e comentando decisões em tempo real."},
-        {role:"user",content:`Preço:${price} Histórico:${closes}`}
-      ]
-    })
-  });
-  const j=await r.json();
-  say(j.choices[0].message.content);
-}
-
-function pause(){paused=!paused;say(paused?"Silêncio tático.":"De volta à leitura.");}
-
-function start(){
-  connect();
-  say("Mesa aberta. Mercado na tela.");
-  setInterval(narrate,10000);
-  setInterval(autoEntry,3000);
-}
-</script>
-</body>
-</html>
+<header id="top"><div class="wrap">
+<nav><div class="brand">THEODOR <span>STEINER</span></div><div class="navlinks"><a href="#sobre" data-pt="Sobre" data-en="About">Sobre</a><a href="#projetos" data-pt="Projetos" data-en="Projects">Projetos</a><a href="#presenca" data-pt="Presença" data-en="Presence">Presença</a><a href="#contato" data-pt="Contato" data-en="Contact">Contato</a></div><button class="lang" id="lang">EN</button></nav>
+<div class="hero"><div class="eyebrow" data-pt="Criador independente • Brasil" data-en="Independent creator • Brazil">Criador independente • Brasil</div>
+<h1>THEODOR<br>STEINER<span style="color:var(--gold)">.</span></h1>
+<p data-pt="Tecnologia, inteligência artificial, música e negócios. Um espaço oficial para apresentar projetos, ideias e trabalho autoral com clareza, método e identidade própria." data-en="Technology, artificial intelligence, music and business. An official space to present projects, ideas and original work with clarity, method and a distinct identity.">Tecnologia, inteligência artificial, música e negócios. Um espaço oficial para apresentar projetos, ideias e trabalho autoral com clareza, método e identidade própria.</p>
+<div class="tag" data-pt="Ideias que viram projetos. Tecnologia que vira realidade." data-en="Ideas into projects. Technology into reality.">Ideias que viram projetos. Tecnologia que vira realidade.</div>
+<div class="actions"><a class="btn primary" href="#projetos" data-pt="CONHEÇA OS PROJETOS" data-en="EXPLORE PROJECTS">CONHEÇA OS PROJETOS</a><a class="btn secondary" href="#contato" data-pt="CONTATO PROFISSIONAL" data-en="PROFESSIONAL CONTACT">CONTATO PROFISSIONAL</a></div></div>
+</div></header>
+<main>
+<section id="sobre"><div class="wrap bio"><div><div class="kicker" data-pt="01 / Sobre Theodor Steiner" data-en="01 / About Theodor Steiner">01 / Sobre Theodor Steiner</div>
+<h2 data-pt="Construir. Experimentar. Conectar." data-en="Build. Experiment. Connect.">Construir. Experimentar. Conectar.</h2>
+<p class="intro" data-pt="Theodor Steiner desenvolve iniciativas independentes que cruzam tecnologia, criação e atividade empresarial. Seu percurso reúne experimentação prática, desenvolvimento de ferramentas próprias, produção musical e pesquisa." data-en="Theodor Steiner develops independent initiatives across technology, creativity and business. His work brings together hands-on experimentation, original tool development, music production and research.">Theodor Steiner desenvolve iniciativas independentes que cruzam tecnologia, criação e atividade empresarial. Seu percurso reúne experimentação prática, desenvolvimento de ferramentas próprias, produção musical e pesquisa.</p>
+<p class="intro" data-pt="Este site reúne informações sobre projetos em andamento e trabalhos autorais. As iniciativas são apresentadas de acordo com seu estágio real de desenvolvimento." data-en="This website brings together information about ongoing projects and original work. Each initiative is presented according to its actual stage of development.">Este site reúne informações sobre projetos em andamento e trabalhos autorais. As iniciativas são apresentadas de acordo com seu estágio real de desenvolvimento.</p></div>
+<div class="facts"><div class="fact"><strong>Nome</strong><span>Theodor Steiner</span></div><div class="fact"><strong data-pt="Base" data-en="Based in">Base</strong><span>Brasil</span></div><div class="fact"><strong data-pt="Idiomas" data-en="Languages">Idiomas</strong><span>Português / English</span></div><div class="fact"><strong data-pt="Áreas" data-en="Fields">Áreas</strong><span data-pt="Tecnologia · Música · Negócios · Pesquisa" data-en="Technology · Music · Business · Research">Tecnologia · Música · Negócios · Pesquisa</span></div></div></div></section>
+<section id="projetos"><div class="wrap"><div class="kicker" data-pt="02 / Projetos e áreas de atuação" data-en="02 / Projects and areas">02 / Projetos e áreas de atuação</div><h2 data-pt="Frentes de criação." data-en="Fields of creation.">Frentes de criação.</h2><p class="intro" data-pt="Conheça as principais frentes de trabalho e pesquisa associadas à marca Theodor Steiner." data-en="Explore the main areas of work and research associated with Theodor Steiner.">Conheça as principais frentes de trabalho e pesquisa associadas à marca Theodor Steiner.</p>
+<div class="grid">
+<article class="card"><div class="num">01 / ARTIFICIAL INTELLIGENCE</div><h3>STEINER AI &amp; STEINER-PONTE</h3><p data-pt="Projetos de pesquisa e desenvolvimento em inteligência artificial, automação local e integração entre modelos de IA e ferramentas no computador Windows." data-en="Research and development projects in artificial intelligence, local automation and integration between AI models and Windows desktop tools.">Projetos de pesquisa e desenvolvimento em inteligência artificial, automação local e integração entre modelos de IA e ferramentas no computador Windows.</p></article>
+<article class="card"><div class="num">02 / MUSIC</div><h3 data-pt="Música e criação autoral" data-en="Music and original work">Música e criação autoral</h3><p data-pt="Composições, letras, conceitos sonoros e experiências de produção musical independente." data-en="Original compositions, lyrics, sound concepts and independent music production experiments.">Composições, letras, conceitos sonoros e experiências de produção musical independente.</p></article>
+<article class="card"><div class="num">03 / BUSINESS</div><h3 data-pt="Negócios e empreendedorismo" data-en="Business and entrepreneurship">Negócios e empreendedorismo</h3><p data-pt="Estudos de mercado, comércio, serviços, revenda e desenvolvimento de oportunidades empresariais." data-en="Market research, commerce, services, resale and the development of business opportunities.">Estudos de mercado, comércio, serviços, revenda e desenvolvimento de oportunidades empresariais.</p></article>
+<article class="card"><div class="num">04 / RESEARCH &amp; HERITAGE</div><h3 data-pt="Pesquisa e história familiar" data-en="Research and family history">Pesquisa e história familiar</h3><p data-pt="Pesquisa documental, memória e investigação da história da família Steiner." data-en="Documentary research, memory and investigation of Steiner family history.">Pesquisa documental, memória e investigação da história da família Steiner.</p></article>
+</div></div></section>
+<section class="manifesto"><div class="wrap"><div class="kicker">THEODOR STEINER / PRINCIPLE</div><blockquote data-pt="“A melhor ideia é aquela que sai do papel, encontra seu propósito e deixa algo real no mundo.”" data-en="“The best idea is the one that leaves the page, finds its purpose and creates something real in the world.”">“A melhor ideia é aquela que sai do papel, encontra seu propósito e deixa algo real no mundo.”</blockquote><p data-pt="Uma identidade construída com projetos reais, transparência sobre o que está em andamento e respeito à autoria." data-en="An identity built on real projects, transparency about what is in progress and respect for authorship.">Uma identidade construída com projetos reais, transparência sobre o que está em andamento e respeito à autoria.</p></div></section>
+<section id="presenca"><div class="wrap"><div class="kicker" data-pt="03 / Presença oficial" data-en="03 / Official presence">03 / Presença oficial</div><h2 data-pt="Acompanhe os canais." data-en="Follow the channels.">Acompanhe os canais.</h2><p class="intro" data-pt="Perfis públicos e projetos digitais associados a Theodor Steiner." data-en="Public profiles and digital projects associated with Theodor Steiner.">Perfis públicos e projetos digitais associados a Theodor Steiner.</p><div class="social"><a href="https://github.com/theodor28" rel="me">GitHub — theodor28</a><a href="https://www.tiktok.com/@theodorsteiner2" rel="me">TikTok — @theodorsteiner2</a></div></div></section>
+<section id="contato" class="contact"><div class="wrap contactbox"><div><div class="kicker" data-pt="04 / Contato" data-en="04 / Contact">04 / Contato</div><h2 data-pt="Vamos conversar." data-en="Let's connect.">Vamos conversar.</h2><p class="intro" data-pt="Para parcerias, projetos e assuntos profissionais, utilize os canais públicos acima." data-en="For partnerships, projects and professional inquiries, use the public channels above.">Para parcerias, projetos e assuntos profissionais, utilize os canais públicos acima.</p></div><a class="btn primary" href="https://github.com/theodor28" data-pt="PERFIL PROFISSIONAL" data-en="PROFESSIONAL PROFILE">PERFIL PROFISSIONAL</a></div></section>
+</main><footer><div class="wrap foot"><span>© <span id="year"></span> THEODOR STEINER</span><span data-pt="Site oficial • Brasil / Internacional" data-en="Official website • Brazil / International">Site oficial • Brasil / Internacional</span></div></footer>
+<script>let en=false;const b=document.getElementById('lang');b.addEventListener('click',()=>{en=!en;document.documentElement.lang=en?'en':'pt-BR';document.querySelectorAll('[data-pt]').forEach(e=>e.textContent=en?e.dataset.en:e.dataset.pt);b.textContent=en?'PT':'EN'});document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>

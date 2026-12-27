@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nSitemap: https://theodor28.github.io/institutional-auto-trader/sitemap.xml\n
