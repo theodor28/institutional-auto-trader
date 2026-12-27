@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theodor-steiner-brand.onrender.com/sitemap.xml
